@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>灯 -AKARI- | PERSONAL BODY MAKE STUDIO</title>
-<meta name="description" content="会員の9割が女性。完全個室のパーソナルボディメイクスタジオ「灯 -AKARI-」。">
+<meta name="description" content="会員の9割が女性。完全個室のパーソナル<wbr>ボディメイク<wbr>スタジオ「灯 -AKARI-」。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -32,6 +32,9 @@
     line-height:1.9;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
+    /* 日本語を文節（<wbr>の位置）で改行し、単語の途中で折り返さない */
+    word-break:keep-all;
+    overflow-wrap:anywhere;
   }
   img{display:block;max-width:100%;}
   a{color:inherit;text-decoration:none;}
@@ -204,6 +207,7 @@
   .motto-main{font-size:19px; font-weight:700; color:var(--ink); line-height:1.7; margin-bottom:12px;}
   .motto-sub{font-size:14px; color:var(--ink-soft); line-height:1.8; margin-top:4px;}
   .motto-sub.letter-reveal{opacity:1; transform:none; transition:none;}
+  .motto-sub.letter-reveal .phrase{display:inline-block; white-space:nowrap;}
   .motto-sub.letter-reveal .char{
     display:inline-block; opacity:0; transform:translateY(6px);
     transition:opacity .5s ease, transform .5s ease;
@@ -277,7 +281,7 @@
   .footer-grid{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;}
   .footer-logo{font-family:var(--font-en); font-size:20px;}
   .footer-logo span{color:var(--coral-deep);}
-  .footer-links{display:flex; gap:28px;}
+  .footer-links{display:flex; flex-wrap:wrap; gap:10px 28px;}
   .footer-links a{font-size:13px; color:var(--ink-soft);}
   .footer-copy{font-size:12px; color:var(--ink-soft); opacity:0.7; margin-top:26px; text-align:center;}
 
@@ -311,8 +315,8 @@
     </div>
     <div class="hero-inner container">
       <div class="hero-eyebrow">PERSONAL BODY MAKE STUDIO</div>
-      <h1 class="hero-title">もっと、<br>自分を好きになる。</h1>
-      <p class="hero-sub">本気で変わりたい女性のための、完全個室のパーソナルボディメイクスタジオ「灯 -AKARI-」。会員の9割が、トレーニング未経験からのスタートです。</p>
+      <h1 class="hero-title">もっと、<br>自分を<wbr>好きに<wbr>なる。</h1>
+      <p class="hero-sub">本気で<wbr>変わりたい<wbr>女性の<wbr>ための、<wbr>完全個室の<wbr>パーソナル<wbr>ボディメイク<wbr>スタジオ<wbr><span style="white-space:nowrap;">「灯 -AKARI-」。</span><wbr>会員の<wbr>9割が、<wbr>トレーニング<wbr>未経験からの<wbr>スタートです。</p>
     </div>
     <div class="hero-scroll"><span>SCROLL</span><span class="line"></span></div>
   </section>
@@ -323,7 +327,7 @@
         <div class="reveal" style="--rd:.05s;">
           <div class="eyebrow">00 / Philosophy</div>
           <h2 class="phil-heading">変わるのは、<br>見た目<span class="accent">だけ</span>じゃない。</h2>
-          <p class="phil-body" style="margin-top:26px;">自己流のダイエットに疲れた。大きなジムは、人の目が気になって足が向かない。そんな女性たちのために、灯は完全個室・女性専用の空間を用意した。鍛えるほどに、姿勢が変わり、歩き方が変わり、鏡を見る時間が変わっていく——その変化を、私たちは"灯り"と呼んでいる。</p>
+          <p class="phil-body" style="margin-top:26px;">自己流の<wbr>ダイエットに<wbr>疲れた。<wbr>大きな<wbr>ジムは、<wbr>人の<wbr>目が<wbr>気に<wbr>なって<wbr>足が<wbr>向かない。<wbr>そんな<wbr>女性たちの<wbr>ために、<wbr>灯は<wbr>完全個室・<wbr>女性専用の<wbr>空間を<wbr>用意した。<wbr>鍛える<wbr>ほどに、<wbr>姿勢が<wbr>変わり、<wbr>歩き方が<wbr>変わり、<wbr>鏡を<wbr>見る<wbr>時間が<wbr>変わっていく<wbr>——<wbr>その<wbr>変化を、<wbr>私たちは<wbr>"灯り"と<wbr>呼んでいる。</p>
         </div>
         <div class="reveal phil-photo" style="--rd:.2s;">
           <img src="assets/detail.jpg" alt="コーラルピンクのダンベルを持つ手元" loading="lazy">
@@ -332,15 +336,15 @@
       <div class="stat-row">
         <div class="reveal" style="--rd:.05s;">
           <div class="stat-num"><span class="cnt" data-to="90">0</span><span class="unit">%</span></div>
-          <div class="stat-label">会員に占める女性の割合</div>
+          <div class="stat-label">会員に<wbr>占める<wbr>女性の<wbr>割合</div>
         </div>
         <div class="reveal" style="--rd:.15s;">
           <div class="stat-num"><span class="cnt" data-to="60">0</span><span class="unit">分</span></div>
-          <div class="stat-label">1セッションの時間</div>
+          <div class="stat-label">1セッションの<wbr>時間</div>
         </div>
         <div class="reveal" style="--rd:.25s;">
           <div class="stat-num"><span class="cnt" data-to="3">0</span><span class="unit">ヶ月</span></div>
-          <div class="stat-label">標準プログラム期間</div>
+          <div class="stat-label">標準<wbr>プログラム期間</div>
         </div>
       </div>
     </div>
@@ -351,7 +355,7 @@
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow">01 / Program</div>
-          <h2 class="sec-heading">なりたい自分から逆算する、<br>3つのプログラム。</h2>
+          <h2 class="sec-heading">なりたい<wbr>自分から<wbr>逆算する、<br>3つの<wbr>プログラム。</h2>
         </div>
       </div>
       <div class="program-grid">
@@ -359,24 +363,24 @@
           <div class="program-photo"><span class="program-num">01</span><img src="assets/program-1.jpg" alt="ケトルベルを持ってスクワットする女性" loading="lazy"></div>
           <div class="program-body">
             <div class="program-tag">BODY MAKE</div>
-            <div class="program-title">気になる部分から、本気で。</div>
-            <p class="program-desc">自重・ケトルベルを使い、無理なく続けられる負荷で結果を出す。停滞しない体型より、変わり続ける体づくりを。</p>
+            <div class="program-title">気になる<wbr>部分から、<wbr>本気で。</div>
+            <p class="program-desc">自重・ケトルベルを<wbr>使い、<wbr>無理なく<wbr>続けられる<wbr>負荷で<wbr>結果を<wbr>出す。<wbr>停滞しない<wbr>体型より、<wbr>変わり続ける<wbr>体づくりを。</p>
           </div>
         </div>
         <div class="program-card reveal" style="--rd:.15s;">
           <div class="program-photo"><span class="program-num">02</span><img src="assets/program-2.jpg" alt="リフォーマーで姿勢改善する女性" loading="lazy"></div>
           <div class="program-body">
             <div class="program-tag">POSTURE & PILATES</div>
-            <div class="program-title">姿勢から、美しく。</div>
-            <p class="program-desc">リフォーマーを使い、呼吸から見直す姿勢改善。しなやかな筋肉と、美しい立ち姿を育てる。</p>
+            <div class="program-title">姿勢から、<wbr>美しく。</div>
+            <p class="program-desc">リフォーマーを<wbr>使い、<wbr>呼吸から<wbr>見直す<wbr>姿勢改善。<wbr>しなやかな<wbr>筋肉と、<wbr>美しい<wbr>立ち姿を<wbr>育てる。</p>
           </div>
         </div>
         <div class="program-card reveal" style="--rd:.25s;">
           <div class="program-photo"><span class="program-num">03</span><img src="assets/hero.jpg" alt="ダンベルを使った筋力トレーニング" loading="lazy"></div>
           <div class="program-body">
             <div class="program-tag">STRENGTH BASIC</div>
-            <div class="program-title">はじめての筋トレも、丁寧に。</div>
-            <p class="program-desc">ダンベルを使った基礎から。フォームを一つひとつ確認しながら、安心して負荷を上げていく。</p>
+            <div class="program-title">はじめての<wbr>筋トレも、<wbr>丁寧に。</div>
+            <p class="program-desc">ダンベルを<wbr>使った<wbr>基礎から。<wbr>フォームを<wbr>一つひとつ<wbr>確認しながら、<wbr>安心して<wbr>負荷を<wbr>上げていく。</p>
           </div>
         </div>
       </div>
@@ -388,24 +392,24 @@
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow">02 / Method</div>
-          <h2 class="sec-heading">灯がこだわる、<br>3つの基本。</h2>
+          <h2 class="sec-heading">灯が<wbr>こだわる、<br>3つの<wbr>基本。</h2>
         </div>
       </div>
       <div class="method-grid">
         <div class="method-card reveal" style="--rd:.05s;">
           <div class="method-index">01</div>
           <div class="method-title">完全個室</div>
-          <p class="method-desc">他の会員と顔を合わせることのない、プライベートな空間。人の目を気にせず、自分のペースで通える。</p>
+          <p class="method-desc">他の<wbr>会員と<wbr>顔を<wbr>合わせる<wbr>ことの<wbr>ない、<wbr>プライベートな<wbr>空間。<wbr>人の<wbr>目を<wbr>気に<wbr>せず、<wbr>自分の<wbr>ペースで<wbr>通える。</p>
         </div>
         <div class="method-card reveal" style="--rd:.15s;">
           <div class="method-index">02</div>
-          <div class="method-title">骨格・姿勢評価に基づく設計</div>
-          <p class="method-desc">一人ひとりの骨格・姿勢・柔軟性を評価した上で、無理のないプログラムを組み立てる。</p>
+          <div class="method-title">骨格・姿勢評価に<wbr>基づく<wbr>設計</div>
+          <p class="method-desc">一人ひとりの<wbr>骨格・姿勢・柔軟性を<wbr>評価した<wbr>上で、<wbr>無理の<wbr>ない<wbr>プログラムを<wbr>組み立てる。</p>
         </div>
         <div class="method-card reveal" style="--rd:.25s;">
           <div class="method-index">03</div>
-          <div class="method-title">体調の波に寄り添う食事サポート</div>
-          <p class="method-desc">ホルモンバランスや体調の波を考慮しながら、無理のない食事管理をLINEで毎日サポート。</p>
+          <div class="method-title">体調の<wbr>波に<wbr>寄り添う<wbr>食事サポート</div>
+          <p class="method-desc">ホルモンバランスや<wbr>体調の<wbr>波を<wbr>考慮しながら、<wbr>無理の<wbr>ない<wbr>食事管理を<wbr>LINEで<wbr>毎日<wbr>サポート。</p>
         </div>
       </div>
     </div>
@@ -416,7 +420,7 @@
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow">03 / Trainer</div>
-          <h2 class="sec-heading">あなたの"なりたい"に、<br>寄り添う人。</h2>
+          <h2 class="sec-heading">あなたの<wbr>"なりたい"に、<br>寄り添う人。</h2>
         </div>
       </div>
       <div class="trainer-wrap reveal" style="--rd:.1s;">
@@ -426,7 +430,7 @@
         <div class="trainer-content">
           <div class="trainer-role">HEAD TRAINER</div>
           <div class="trainer-name">上原 健太</div>
-          <p class="trainer-bio">筋トレを始めたのは、8歳のとき。人口600人に満たない沖縄・渡嘉敷島で育ち、テレビゲームもない環境で、遊び場所は海か山しかなかった——筋トレも、当時の自分にとっては遊びの延長線上にあるものだった。33年経った今も、その感覚は変わらない。がむしゃらに追い込むことだけがすべてではないと知っているのは、"きつさ"より先に"楽しさ"を知っているから。大切なのは、クライアント自身の今日のコンディション。呼吸や表情の変化まで見極めながら、初めての筋トレも安心に変える。</p>
+          <p class="trainer-bio">筋トレを<wbr>始めたのは、<wbr>8歳の<wbr>とき。<wbr>人口600人に<wbr>満たない<wbr>沖縄・渡嘉敷島で<wbr>育ち、<wbr>テレビゲームも<wbr>ない<wbr>環境で、<wbr>遊び場所は<wbr>海か<wbr>山しかなかった<wbr>——筋トレも、<wbr>当時の<wbr>自分に<wbr>とっては<wbr>遊びの<wbr>延長線上に<wbr>ある<wbr>ものだった。<wbr>33年経った<wbr>今も、<wbr>その<wbr>感覚は<wbr>変わらない。<wbr>がむしゃらに<wbr>追い込むことだけが<wbr>すべてではないと<wbr>知っているのは、<wbr>"きつさ"より<wbr>先に<wbr>"楽しさ"を<wbr>知っているから。<wbr>大切なのは、<wbr>クライアント自身の<wbr>今日の<wbr>コンディション。<wbr>呼吸や<wbr>表情の<wbr>変化まで<wbr>見極めながら、<wbr>初めての<wbr>筋トレも<wbr>安心に<wbr>変える。</p>
           <div class="trainer-stats">
             <div>
               <div class="stat-num"><span class="cnt" data-to="33">0</span><span class="unit">年</span></div>
@@ -452,11 +456,11 @@
           </div>
           <div class="trainer-motto">
             <span class="motto-label">MOTTO</span>
-            <p class="motto-main reveal" style="--rd:0s;">人は、願う強さの分だけ、変わることができる。</p>
-            <p class="motto-sub letter-reveal reveal" style="--rd:0s;">けれど、一人では続けられないほどの弱さも持っている</p>
-            <p class="motto-sub slow-rise reveal" style="--rd:2.1s;">——だからこそ、隣を伴走する人が要る。</p>
+            <p class="motto-main reveal" style="--rd:0s;">人は、<wbr>願う<wbr>強さの<wbr>分だけ、<wbr>変わる<wbr>ことができる。</p>
+            <p class="motto-sub letter-reveal reveal" style="--rd:0s;">けれど、<wbr>一人では<wbr>続けられない<wbr>ほどの<wbr>弱さも<wbr>持っている</p>
+            <p class="motto-sub slow-rise reveal" style="--rd:2.1s;">——だからこそ、<wbr>隣を<wbr>伴走する<wbr>人が要る。</p>
           </div>
-          <p class="trainer-note">クライアントのコンディションを最優先に、丁寧に指導するスタイルが信条。</p>
+          <p class="trainer-note">クライアントの<wbr>コンディションを<wbr>最優先に、<wbr>丁寧に<wbr>指導する<wbr>スタイルが<wbr>信条。</p>
         </div>
       </div>
     </div>
@@ -467,23 +471,23 @@
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow">04 / Voice</div>
-          <h2 class="sec-heading">灯った、<br>その先の声。</h2>
+          <h2 class="sec-heading">灯った、<br>その<wbr>先の<wbr>声。</h2>
         </div>
       </div>
       <div class="voice-grid">
         <div class="voice-card reveal" style="--rd:.05s;">
           <div class="voice-mark">"</div>
-          <p class="voice-text">運動経験はゼロでしたが、今では筋トレの時間が楽しみになりました。個室だから、周りを気にせず頑張れます。</p>
+          <p class="voice-text">運動経験は<wbr>ゼロでしたが、<wbr>今では<wbr>筋トレの<wbr>時間が<wbr>楽しみに<wbr>なりました。<wbr>個室だから、<wbr>周りを<wbr>気に<wbr>せず<wbr>頑張れます。</p>
           <div class="voice-meta">会員 / 30代・会社員</div>
         </div>
         <div class="voice-card reveal" style="--rd:.15s;">
           <div class="voice-mark">"</div>
-          <p class="voice-text">「姿勢が変わったね」と周りから言われるようになりました。数字より先に、見た目と気持ちが変わった気がします。</p>
+          <p class="voice-text">「姿勢が<wbr>変わったね」と<wbr>周りから<wbr>言われるように<wbr>なりました。<wbr>数字より<wbr>先に、<wbr>見た目と<wbr>気持ちが<wbr>変わった<wbr>気が<wbr>します。</p>
           <div class="voice-meta">会員 / 40代・自営業</div>
         </div>
         <div class="voice-card reveal" style="--rd:.25s;">
           <div class="voice-mark">"</div>
-          <p class="voice-text">体調に波がある月でも、無理のないメニューに調整してもらえるので、途中で挫折せずに続けられています。</p>
+          <p class="voice-text">体調に<wbr>波が<wbr>ある<wbr>月でも、<wbr>無理の<wbr>ない<wbr>メニューに<wbr>調整して<wbr>もらえるので、<wbr>途中で<wbr>挫折せずに<wbr>続けられています。</p>
           <div class="voice-meta">会員 / 20代・会社員</div>
         </div>
       </div>
@@ -495,7 +499,7 @@
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow">05 / Plan</div>
-          <h2 class="sec-heading">続けやすさも、<br>設計のうち。</h2>
+          <h2 class="sec-heading">続けやすさも、<br>設計の<wbr>うち。</h2>
         </div>
       </div>
       <div class="plan-grid">
@@ -504,7 +508,7 @@
           <div class="plan-jp">体験セッション</div>
           <div class="plan-price"><span class="yen">¥</span>6,000</div>
           <div class="plan-unit">60分 / 1回</div>
-          <p class="plan-desc">まずは評価から。今の身体の状態と、なりたい自分までの距離を一緒に確認する60分。</p>
+          <p class="plan-desc">まずは<wbr>評価から。<wbr>今の<wbr>身体の<wbr>状態と、<wbr>なりたい<wbr>自分までの<wbr>距離を<wbr>一緒に<wbr>確認する<wbr>60分。</p>
         </div>
         <div class="plan-card is-featured reveal" style="--rd:.15s;">
           <div class="plan-badge">おすすめ</div>
@@ -512,14 +516,14 @@
           <div class="plan-jp">月8回コース</div>
           <div class="plan-price"><span class="yen">¥</span>92,000</div>
           <div class="plan-unit">60分 / 月8回・週2回ペース</div>
-          <p class="plan-desc">最も選ばれているペース。3ヶ月続けることで、変化が定着しはじめる標準コース。</p>
+          <p class="plan-desc">最も<wbr>選ばれている<wbr>ペース。<wbr>3ヶ月続ける<wbr>ことで、<wbr>変化が<wbr>定着しはじめる<wbr>標準コース。</p>
         </div>
         <div class="plan-card reveal" style="--rd:.25s;">
           <div class="plan-name">INTENSIVE</div>
           <div class="plan-jp">月12回コース</div>
           <div class="plan-price"><span class="yen">¥</span>128,000</div>
           <div class="plan-unit">60分 / 月12回・週3回ペース</div>
-          <p class="plan-desc">期間を区切って、最速で変化に迫りたい人へ。結婚式・撮影前の仕上げにも。</p>
+          <p class="plan-desc">期間を<wbr>区切って、<wbr>最速で<wbr>変化に<wbr>迫りたい<wbr>人へ。<wbr>結婚式・撮影前の<wbr>仕上げにも。</p>
         </div>
       </div>
     </div>
@@ -530,14 +534,14 @@
     <div class="final-inner container">
       <div class="reveal">
         <div class="eyebrow final-eyebrow">Reservation</div>
-        <h2 class="final-title">灯る日は、<br>今日から始まる。</h2>
-        <p class="final-sub" style="margin-left:auto;margin-right:auto;">無料カウンセリングにて、目的と今の身体の状態を伺います。まずは、話すことから始めましょう。</p>
+        <h2 class="final-title">灯る<wbr>日は、<br>今日から<wbr>始まる。</h2>
+        <p class="final-sub" style="margin-left:auto;margin-right:auto;">無料カウンセリングにて、<wbr>目的と<wbr>今の<wbr>身体の<wbr>状態を<wbr>伺います。<wbr>まずは、<wbr>話す<wbr>ことから<wbr>始めましょう。</p>
       </div>
       <div class="reveal final-contact" style="--rd:.15s;">
         <span class="label">無料カウンセリング予約</span>
         <a href="tel:0570-XXX-XXX" class="num">0570-XXX-XXX</a>
         <span class="hours">受付 10:00 — 21:00　年中無休</span>
-        <a href="#" class="final-btn">WEBで予約する</a>
+        <a href="#" class="final-btn">WEBで<wbr>予約する</a>
       </div>
       <div class="reveal final-access" style="--rd:.2s;">
         <div class="final-access-info">
@@ -571,15 +575,24 @@
 <script>
   /* letter-by-letter reveal for the motto's second line */
   document.querySelectorAll('.letter-reveal').forEach(function(el){
-    var text = el.textContent;
+    /* 文節（<wbr>区切り）ごとにまとめ、文節の途中で改行されないようにする */
+    var phrases = el.innerHTML.split(/<wbr\s*\/?>/i).map(function(h){
+      var t = document.createElement('span'); t.innerHTML = h; return t.textContent;
+    });
     el.textContent = '';
-    var baseDelay = 450, step = 55;
-    Array.prototype.forEach.call(text, function(ch, i){
-      var span = document.createElement('span');
-      span.className = 'char';
-      span.style.transitionDelay = (baseDelay + i * step) + 'ms';
-      span.textContent = ch === ' ' ? ' ' : ch;
-      el.appendChild(span);
+    var baseDelay = 450, step = 55, i = 0;
+    phrases.forEach(function(phrase){
+      var group = document.createElement('span');
+      group.className = 'phrase';
+      Array.prototype.forEach.call(phrase, function(ch){
+        var span = document.createElement('span');
+        span.className = 'char';
+        span.style.transitionDelay = (baseDelay + i * step) + 'ms';
+        span.textContent = ch === ' ' ? ' ' : ch;
+        group.appendChild(span);
+        i++;
+      });
+      el.appendChild(group);
     });
   });
 
